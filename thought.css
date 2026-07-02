@@ -4,8 +4,9 @@
   box-sizing: border-box;
   background-color: #201313;
 }
-.header {
 
+.header {
+ 
   display: flex;
   position: fixed;
   padding-top: 10px;
